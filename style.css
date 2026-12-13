@@ -334,6 +334,7 @@ html.js .reveal.in{opacity:1;transform:none}
   .nav__links a{padding-block:13px;border-bottom:1px solid rgba(230,225,216,.7);font-size:1rem}
   .nav__links a::after{display:none}
   .burger{display:grid}
+  .nav__links+.nav__end{margin-inline-start:auto}
   .nav__end .btn span{display:none}
   .nav__end .btn{padding:.7em .85em}
   .mobar{display:grid}
