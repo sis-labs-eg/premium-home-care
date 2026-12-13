@@ -8,4 +8,4 @@ Healthcare services at home for critically ill patients.
 
 Static site, no build step, no external dependencies. Hosted with GitHub Pages.
 
-Contact: 01557899909 / 01016232323 — PHC1.Premium@gmail.com
+Contact: 01557899909 — PHC1.Premium@gmail.com
