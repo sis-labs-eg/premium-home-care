@@ -399,3 +399,10 @@ html.js .reveal.in{opacity:1;transform:none}
   .showcase{grid-template-columns:1fr}
   .showcase__media{min-height:0;aspect-ratio:16/10}
 }
+
+/* service landing pages ------------------------------------------------ */
+.svc-page .section:first-of-type{padding-top:clamp(22px,4vw,36px)}
+.svc-page h1{margin:0 0 14px;max-width:22ch}
+.svc-page .lead{margin:0 0 clamp(20px,3vw,28px)}
+.svc-page .sec-head h2{font-size:clamp(1.25rem,3.4vw,1.7rem)}
+.svc-page .why__i{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
